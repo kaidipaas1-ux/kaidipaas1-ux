@@ -1,5 +1,6 @@
-## Hi there 👋
+## Hi, I’m Kaidi 👋
 
+I have a background in SQL and databases, and I’m building my skills in Power BI and data analysis. This portfolio showcases projects where I clean and model data, check its quality, and build reports that answer practical business questions.
 <!--
 **kaidipaas1-ux/kaidipaas1-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
